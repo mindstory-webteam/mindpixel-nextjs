@@ -81,8 +81,8 @@ export default function ServiceDetailPage({ serviceSlug }) {
   return (
     <>
       <SEO
-        title={`${service.title} | MindPixel Services`}
-        description={service.shortDescription}
+        title={service.metaTitle || `${service.title} | MindPixel Services`}
+        description={service.metaDescription || service.shortDescription}
       />
 
       <div ref={containerRef} className="bg-white font-syne">

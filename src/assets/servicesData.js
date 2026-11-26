@@ -4,6 +4,9 @@ export const SERVICES_DATA = [
   {
     id: "01",
     slug: "mobile-app-development",
+    metaTitle: "Mobile Application Development in Thrissur",
+    metaDescription:
+      "Looking for mobile application development in Thrissur? We build fast iOS & Android apps with React Native, Flutter, Swift & Kotlin. Get a quote.",
     title: "Mobile App Development",
     subtitle: "Native & Cross-Platform Excellence",
     badge: "iOS & Android",
@@ -142,6 +145,9 @@ export const SERVICES_DATA = [
   {
     id: "02",
     slug: "saas-application",
+    metaTitle: "SaaS Products in Thrissur | MindPixel",
+    metaDescription:
+      "Build scalable SaaS products in Thrissur with multi-tenant architecture, Stripe billing, secure RBAC, and real-time sync. Launch your SaaS idea.",
     title: "SaaS Application",
     subtitle: "Cloud-Native Platforms Built to Scale",
     badge: "Cloud & Multi-Tenant",
@@ -276,6 +282,9 @@ export const SERVICES_DATA = [
   {
     id: "03",
     slug: "custom-software",
+    metaTitle: "Custom Software Company in Thrissur",
+    metaDescription:
+      "Custom software company in Thrissur building bespoke apps, workflow automation, and ERP/CRM integrations. Zero per-seat fees and full code ownership.",
     title: "Custom Software",
     subtitle: "Bespoke Engineering Tailored to Your Workflows",
     badge: "Bespoke Solutions",
@@ -410,6 +419,9 @@ export const SERVICES_DATA = [
   {
     id: "04",
     slug: "enterprise-software",
+    metaTitle: "Enterprise software company in Thrissur",
+    metaDescription:
+      "Enterprise software company in Thrissur delivering secure, scalable systems with SSO/SAML, RBAC, BI dashboards, and 24/7 SLA support. Book a consultation.",
     title: "Enterprise Software",
     subtitle: "Complex Workflows Simplified at Scale",
     badge: "Enterprise Grade",
@@ -544,6 +556,9 @@ export const SERVICES_DATA = [
   {
     id: "05",
     slug: "ui-ux-design",
+    metaTitle: "UI UX Design Services in Thrissur, Kerala",
+    metaDescription:
+      "UI UX design services in Kerala: user research, Figma prototypes, design systems, and WCAG-accessible interfaces that convert. Start your project.",
     title: "UI / UX Design",
     subtitle: "Human-Centred Digital Experiences that Convert",
     badge: "Design Systems & Research",
@@ -677,6 +692,9 @@ export const SERVICES_DATA = [
   {
     id: "06",
     slug: "seo",
+    metaTitle: "SEO Services in Thrissur | MindPixel",
+    metaDescription:
+      "Data-driven SEO services in Thrissur: technical audits, Core Web Vitals, keyword strategy, and schema markup. 100% white-hat SEO to grow organic leads.",
     title: "Search Engine Optimization (SEO)",
     subtitle: "Organic Growth Engine Built for Long-Term Authority",
     badge: "Organic Search & Technical SEO",

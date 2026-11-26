@@ -21,8 +21,8 @@ export async function generateMetadata({ params }) {
   }
 
   return {
-    title: `${service.title} | MindPixel Services`,
-    description: service.shortDescription,
+    title: service.metaTitle || `${service.title} | MindPixel Services`,
+    description: service.metaDescription || service.shortDescription,
     alternates: {
       canonical: `https://mpxcode.com/service/${slug}`,
     },
