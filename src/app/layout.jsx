@@ -2,6 +2,7 @@ import { Suspense } from "react";
 import Script from "next/script";
 import "./globals.css";
 import FaviconBlinker from "@/components/FaviconBlinker";
+import GlobalSnowfall from "@/components/GlobalSnowfall";
 import { Syne, Geist } from "next/font/google";
 
 const syne = Syne({
@@ -208,6 +209,7 @@ export default function RootLayout({ children }) {
           />
         </noscript>
         <FaviconBlinker />
+        <GlobalSnowfall />
         {children}
       </body>
     </html>
