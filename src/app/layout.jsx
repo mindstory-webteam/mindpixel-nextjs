@@ -40,13 +40,18 @@ const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "Mind Pixel",
+  "description": "The web design and development arm of MindStory.",
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "MindStory"
+  },
   "image": "https://mpxcode.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmyndpixel.843680e1.png&w=384&q=75",
   "@id": "",
   "url": "https://mpxcode.com/",
-  "telephone": "+918281610051",
+  "telephone": ["+91-8281610051", "+91-9778189712"],
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "opp. MTHS, near Gossayikkunnu, West Hill Residence, Kuriachira",
+    "streetAddress": "Indel House Building, opposite MTHS, near Gossayikunnu, Kuriachira",
     "addressLocality": "Thrissur",
     "postalCode": "680006",
     "addressCountry": "IN"

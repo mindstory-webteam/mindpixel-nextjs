@@ -93,7 +93,7 @@ export default function ChatbotWidget({
         {
           id: (Date.now() + 1).toString(),
           role: 'assistant',
-          content: 'I am currently experiencing high traffic! Please contact our team directly via WhatsApp at +91 8281610051 / +91 9778189712 or email us at hello@mindstory.in.',
+          content: 'I am currently experiencing high traffic! Please contact our team directly via WhatsApp at +91-8281610051 / +91-9778189712 or email us at hello@mindstory.in.',
           timestamp: new Date(),
         },
       ]);
