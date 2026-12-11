@@ -21,7 +21,7 @@ const OurMembers = () => {
       <div className="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div>
           <h2 className="text-[32px] lg:text-4xl font-normal tracking-tight leading-tight">
-            Meet the MindPixel team
+            Meet the Mind Pixel team
           </h2>
         </div>
         <div className="md:text-right">

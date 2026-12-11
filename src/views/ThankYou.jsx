@@ -10,7 +10,7 @@ export default function ThankYou() {
     window.dataLayer.push({
       event: "virtual_page_view",
       page_path: "/thank-you",
-      page_title: "Thank You | MindPixel"
+      page_title: "Thank You | Mind Pixel"
     });
   }, []);
 
@@ -27,7 +27,7 @@ export default function ThankYou() {
       textAlign: "center"
     }}>
       <SEO 
-        title="Thank You | MindPixel" 
+        title="Thank You | Mind Pixel" 
         description="Thank you for your submission. We will get back to you shortly." 
       />
 

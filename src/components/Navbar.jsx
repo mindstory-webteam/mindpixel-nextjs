@@ -133,7 +133,7 @@ const Navbar = () => {
           <div className="shrink-0 flex items-center">
             <Image
               src={img.myndpixel}
-              alt="MyndPixel Logo"
+              alt="Mind Pixel Logo"
               width={112}
               height={32}
               priority
@@ -179,7 +179,7 @@ const Navbar = () => {
         >
           <Image
             src={img.myndpixel}
-            alt="MyndPixel Logo"
+            alt="Mind Pixel Logo"
             width={100}
             height={28}
             priority
@@ -219,7 +219,7 @@ const Navbar = () => {
           <div className="flex items-center justify-between pt-5 pb-4">
             <Image
               src={img.myndpixel}
-              alt="MyndPixel Logo"
+              alt="Mind Pixel Logo"
               width={100}
               height={28}
               className="h-7 w-auto cursor-pointer"

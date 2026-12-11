@@ -32,7 +32,7 @@ const Portfolio = () => {
     <>
       <SEO 
         title="Portfolio | Web Design & Digital Marketing Work" 
-        description="View the work of MindPixel. We have elevated 150+ brands through expert web design, UI/UX, SEO, and growth marketing in Thrissur, Kerala." 
+        description="View the work of Mind Pixel. We have elevated 150+ brands through expert web design, UI/UX, SEO, and growth marketing in Thrissur, Kerala." 
       />
 
       <div ref={containerRef} style={{ background: "#fff" }}>

@@ -78,8 +78,8 @@ const localBusinessSchema = {
 const corporationSchema = {
   "@context": "https://schema.org",
   "@type": "Corporation",
-  "name": "Mind pixel",
-  "alternateName": "Mind pixel",
+  "name": "Mind Pixel",
+  "alternateName": "Mind Pixel",
   "url": "https://mpxcode.com/",
   "logo": "https://mpxcode.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmyndpixel.843680e1.png&w=256&q=75",
   "sameAs": [
@@ -94,10 +94,10 @@ const faqSchema = {
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What services does MindPixel offer?",
+      "name": "What services does Mind Pixel offer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "MindPixel offers web design and development, custom software, mobile app development, SaaS applications, enterprise software, UI/UX design, SEO, paid media, and growth marketing under one roof as the creative and web arm of MindStory."
+        "text": "Mind Pixel offers web design and development, custom software, mobile app development, SaaS applications, enterprise software, UI/UX design, SEO, paid media, and growth marketing under one roof as the creative and web arm of MindStory."
       }
     },
     {

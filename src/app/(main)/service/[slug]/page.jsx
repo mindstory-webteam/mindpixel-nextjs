@@ -15,13 +15,13 @@ export async function generateMetadata({ params }) {
 
   if (!service) {
     return {
-      title: "Service | MindPixel",
-      description: "Digital transformation, web design, and software engineering services by MindPixel.",
+      title: "Service | Mind Pixel",
+      description: "Digital transformation, web design, and software engineering services by Mind Pixel.",
     };
   }
 
   return {
-    title: service.metaTitle || `${service.title} | MindPixel Services`,
+    title: service.metaTitle || `${service.title} | Mind Pixel Services`,
     description: service.metaDescription || service.shortDescription,
     alternates: {
       canonical: `https://mpxcode.com/service/${slug}`,

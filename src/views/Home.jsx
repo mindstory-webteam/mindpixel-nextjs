@@ -41,7 +41,7 @@ const Home = () => {
         <ChatbotWidget
           brandColor="#1a1a1a"
           brandName="Elo"
-          companyName="Mindpixel"
+          companyName="Mind Pixel"
         />
       )}
     </>

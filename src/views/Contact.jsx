@@ -35,8 +35,8 @@ const Contact = () => {
       className="contact-page-wrapper pb-10"
     >
       <SEO 
-        title="Contact Us | MindPixel Web Development Company" 
-        description="Contact MindPixel, a leading web design and digital marketing company in Thrissur, Kerala. Let's build a digital presence that drives real results." 
+        title="Contact Us | Mind Pixel Web Development Company" 
+        description="Contact Mind Pixel, a leading web design and digital marketing company in Thrissur, Kerala. Let's build a digital presence that drives real results." 
       />
 
       <style>{`

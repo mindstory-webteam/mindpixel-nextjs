@@ -4,16 +4,16 @@ import Core from 'smooothy'
 import fastdom from 'fastdom'
 
 const slidesData = [
-  { id: 1, text: "MindPixel delivered exactly what we needed for our business website. Their team was professional, responsive, and completed the project on time with excellent design quality.", username: "Rahul, Kochi", color: '#fafafa', stars: 4.5 },
-  { id: 2, text: "We approached MindPixel for web development and branding support. The entire process was smooth, and the final output exceeded our expectations.", username: "Priya S, Bengaluru", color: '#fafafa', stars: 4 },
-  { id: 3, text: "Highly satisfied with the website and support provided by MindPixel. Their attention to detail and technical expertise really helped our business grow online.", username: "Arjun N, Chennai", color: '#fafafa', stars: 5 },
-  { id: 4, text: "MindPixel created a modern and user-friendly website for our company. The team understood our requirements clearly and delivered great results.", username: "Sneha K, Mumbai", color: '#fafafa', stars: 4.5 },
-  { id: 5, text: "Excellent service and timely delivery. MindPixel helped us build a strong online presence with a clean and professional website.", username: "Vishnu R, Hyderabad", color: '#fafafa', stars: 4 },
-  { id: 6, text: "Working with MindPixel was a great experience. Their team handled our website project professionally and provided continuous support throughout the process.", username: "Anjali Krishnan, Kochi", color: '#fafafa', stars: 4.5 },
-  { id: 7, text: "MindPixel delivered a clean, fast, and modern website that perfectly matched our brand vision. Highly recommended for web and software solutions.", username: "Rohit V, Delhi", color: '#fafafa', stars: 5 },
-  { id: 8, text: "The team at MindPixel understood our requirements quickly and transformed our ideas into a professional digital platform. Very happy with the outcome.", username: "Meera I, Chennai", color: '#fafafa', stars: 5 },
-  { id: 9, text: "From design to development, MindPixel managed everything smoothly. Their communication and commitment to quality were impressive.", username: "Karthik R, Hyderabad", color: '#fafafa', stars: 4.5 },
-  { id: 10, text: "We partnered with MindPixel for our company website and branding. The final result was professional, responsive, and delivered on schedule.", username: "Neha J, Pune", color: '#fafafa', stars: 4 },
+  { id: 1, text: "Mind Pixel delivered exactly what we needed for our business website. Their team was professional, responsive, and completed the project on time with excellent design quality.", username: "Rahul, Kochi", color: '#fafafa', stars: 4.5 },
+  { id: 2, text: "We approached Mind Pixel for web development and branding support. The entire process was smooth, and the final output exceeded our expectations.", username: "Priya S, Bengaluru", color: '#fafafa', stars: 4 },
+  { id: 3, text: "Highly satisfied with the website and support provided by Mind Pixel. Their attention to detail and technical expertise really helped our business grow online.", username: "Arjun N, Chennai", color: '#fafafa', stars: 5 },
+  { id: 4, text: "Mind Pixel created a modern and user-friendly website for our company. The team understood our requirements clearly and delivered great results.", username: "Sneha K, Mumbai", color: '#fafafa', stars: 4.5 },
+  { id: 5, text: "Excellent service and timely delivery. Mind Pixel helped us build a strong online presence with a clean and professional website.", username: "Vishnu R, Hyderabad", color: '#fafafa', stars: 4 },
+  { id: 6, text: "Working with Mind Pixel was a great experience. Their team handled our website project professionally and provided continuous support throughout the process.", username: "Anjali Krishnan, Kochi", color: '#fafafa', stars: 4.5 },
+  { id: 7, text: "Mind Pixel delivered a clean, fast, and modern website that perfectly matched our brand vision. Highly recommended for web and software solutions.", username: "Rohit V, Delhi", color: '#fafafa', stars: 5 },
+  { id: 8, text: "The team at Mind Pixel understood our requirements quickly and transformed our ideas into a professional digital platform. Very happy with the outcome.", username: "Meera I, Chennai", color: '#fafafa', stars: 5 },
+  { id: 9, text: "From design to development, Mind Pixel managed everything smoothly. Their communication and commitment to quality were impressive.", username: "Karthik R, Hyderabad", color: '#fafafa', stars: 4.5 },
+  { id: 10, text: "We partnered with Mind Pixel for our company website and branding. The final result was professional, responsive, and delivered on schedule.", username: "Neha J, Pune", color: '#fafafa', stars: 4 },
 ]
 
 const AUTO_SPEED = 0.6

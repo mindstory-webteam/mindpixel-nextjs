@@ -24,7 +24,7 @@ export const WORK_DATA = [
     sticky: {
       img: "https://images.pexels.com/photos/16129724/pexels-photo-16129724.jpeg",
       eyebrow: "Case Study",
-      body: "Mindpixel partnered with a leading retail brand to craft a seamless digital storefront that bridges physical and online shopping experiences.",
+      body: "Mind Pixel partnered with a leading retail brand to craft a seamless digital storefront that bridges physical and online shopping experiences.",
       heading: "Redefining how people discover and shop for products in a mobile-first world.",
       liveUrl: "https://www.shreebhojana.com/",
     },
@@ -37,7 +37,7 @@ export const WORK_DATA = [
       services: ["UI/UX Design", "Web Development", "Performance Optimisation", "CMS Integration"],
       image: `${img.shreebhojanproductimg2}`,
       description:
-        "Mindpixel collaborated with a leading retail chain to redesign their entire e-commerce presence from the ground up. Our team delivered a pixel-perfect, conversion-focused storefront built for speed and scalability reducing load time by 60% and increasing mobile conversions by 38% within the first quarter of launch.",
+        "Mind Pixel collaborated with a leading retail chain to redesign their entire e-commerce presence from the ground up. Our team delivered a pixel-perfect, conversion-focused storefront built for speed and scalability reducing load time by 60% and increasing mobile conversions by 38% within the first quarter of launch.",
       specs: [
         { label: "Stack", value: "Next.js / TypeScript / Tailwind CSS / Sanity CMS" },
         { label: "Timescale", value: "16 Weeks" },
@@ -59,20 +59,20 @@ export const WORK_DATA = [
     sticky: {
       img: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=80",
       eyebrow: "Case Study",
-      body: "Mindpixel built a live monitoring platform that gives energy operators full visibility into their smart grid infrastructure.",
+      body: "Mind Pixel built a live monitoring platform that gives energy operators full visibility into their smart grid infrastructure.",
       heading: "Smart grids need smarter interfaces we built both.",
       cta: "Discover Story",
     },
     ourWork: {
       heading: "Deep Heat,\nClean Future",
-      body: "Aurora's closed-loop system extracts heat from depths of 3–5 km. Mindpixel designed the control layer that operators rely on daily.",
+      body: "Aurora's closed-loop system extracts heat from depths of 3–5 km. Mind Pixel designed the control layer that operators rely on daily.",
       cta: "Explore Works",
     },
     details: {
       services: ["Dashboard Design", "Backend Engineering", "IoT Integration", "DevOps"],
       image: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1920&q=80",
       description:
-        "Mindpixel partnered with Aurora Energy to build a real-time analytics dashboard for smart grid monitoring. The platform ingests live telemetry from thousands of distributed sensors and surfaces actionable insights to grid operators across 14 countries all within a sub-200ms response window.",
+        "Mind Pixel partnered with Aurora Energy to build a real-time analytics dashboard for smart grid monitoring. The platform ingests live telemetry from thousands of distributed sensors and surfaces actionable insights to grid operators across 14 countries all within a sub-200ms response window.",
       specs: [
         { label: "Stack", value: "React / Node.js / Python / InfluxDB / Grafana" },
         { label: "Timescale", value: "20 Weeks" },
@@ -94,20 +94,20 @@ export const WORK_DATA = [
     sticky: {
       img: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=80",
       eyebrow: "Case Study",
-      body: "Mindpixel built a live monitoring platform that gives energy operators full visibility into their smart grid infrastructure.",
+      body: "Mind Pixel built a live monitoring platform that gives energy operators full visibility into their smart grid infrastructure.",
       heading: "Smart grids need smarter interfaces we built both.",
       cta: "Discover Story",
     },
     ourWork: {
       heading: "Deep Heat,\nClean Future",
-      body: "Aurora's closed-loop system extracts heat from depths of 3–5 km. Mindpixel designed the control layer that operators rely on daily.",
+      body: "Aurora's closed-loop system extracts heat from depths of 3–5 km. Mind Pixel designed the control layer that operators rely on daily.",
       cta: "Explore Works",
     },
     details: {
       services: ["Dashboard Design", "Backend Engineering", "IoT Integration", "DevOps"],
       image: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1920&q=80",
       description:
-        "Mindpixel partnered with Aurora Energy to build a real-time analytics dashboard for smart grid monitoring. The platform ingests live telemetry from thousands of distributed sensors and surfaces actionable insights to grid operators across 14 countries all within a sub-200ms response window.",
+        "Mind Pixel partnered with Aurora Energy to build a real-time analytics dashboard for smart grid monitoring. The platform ingests live telemetry from thousands of distributed sensors and surfaces actionable insights to grid operators across 14 countries all within a sub-200ms response window.",
       specs: [
         { label: "Stack", value: "React / Node.js / Python / InfluxDB / Grafana" },
         { label: "Timescale", value: "20 Weeks" },
@@ -129,20 +129,20 @@ export const WORK_DATA = [
     sticky: {
       img: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=80",
       eyebrow: "Case Study",
-      body: "Mindpixel built a live monitoring platform that gives energy operators full visibility into their smart grid infrastructure.",
+      body: "Mind Pixel built a live monitoring platform that gives energy operators full visibility into their smart grid infrastructure.",
       heading: "Smart grids need smarter interfaces we built both.",
       cta: "Discover Story",
     },
     ourWork: {
       heading: "Deep Heat,\nClean Future",
-      body: "Aurora's closed-loop system extracts heat from depths of 3–5 km. Mindpixel designed the control layer that operators rely on daily.",
+      body: "Aurora's closed-loop system extracts heat from depths of 3–5 km. Mind Pixel designed the control layer that operators rely on daily.",
       cta: "Explore Works",
     },
     details: {
       services: ["Dashboard Design", "Backend Engineering", "IoT Integration", "DevOps"],
       image: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1920&q=80",
       description:
-        "Mindpixel partnered with Aurora Energy to build a real-time analytics dashboard for smart grid monitoring. The platform ingests live telemetry from thousands of distributed sensors and surfaces actionable insights to grid operators across 14 countries all within a sub-200ms response window.",
+        "Mind Pixel partnered with Aurora Energy to build a real-time analytics dashboard for smart grid monitoring. The platform ingests live telemetry from thousands of distributed sensors and surfaces actionable insights to grid operators across 14 countries all within a sub-200ms response window.",
       specs: [
         { label: "Stack", value: "React / Node.js / Python / InfluxDB / Grafana" },
         { label: "Timescale", value: "20 Weeks" },
@@ -164,20 +164,20 @@ export const WORK_DATA = [
     sticky: {
       img: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=80",
       eyebrow: "Case Study",
-      body: "Mindpixel built a live monitoring platform that gives energy operators full visibility into their smart grid infrastructure.",
+      body: "Mind Pixel built a live monitoring platform that gives energy operators full visibility into their smart grid infrastructure.",
       heading: "Smart grids need smarter interfaces we built both.",
       cta: "Discover Story",
     },
     ourWork: {
       heading: "Deep Heat,\nClean Future",
-      body: "Aurora's closed-loop system extracts heat from depths of 3–5 km. Mindpixel designed the control layer that operators rely on daily.",
+      body: "Aurora's closed-loop system extracts heat from depths of 3–5 km. Mind Pixel designed the control layer that operators rely on daily.",
       cta: "Explore Works",
     },
     details: {
       services: ["Dashboard Design", "Backend Engineering", "IoT Integration", "DevOps"],
       image: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1920&q=80",
       description:
-        "Mindpixel partnered with Aurora Energy to build a real-time analytics dashboard for smart grid monitoring. The platform ingests live telemetry from thousands of distributed sensors and surfaces actionable insights to grid operators across 14 countries all within a sub-200ms response window.",
+        "Mind Pixel partnered with Aurora Energy to build a real-time analytics dashboard for smart grid monitoring. The platform ingests live telemetry from thousands of distributed sensors and surfaces actionable insights to grid operators across 14 countries all within a sub-200ms response window.",
       specs: [
         { label: "Stack", value: "React / Node.js / Python / InfluxDB / Grafana" },
         { label: "Timescale", value: "20 Weeks" },
@@ -199,20 +199,20 @@ export const WORK_DATA = [
     sticky: {
       img: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=80",
       eyebrow: "Case Study",
-      body: "Mindpixel built a live monitoring platform that gives energy operators full visibility into their smart grid infrastructure.",
+      body: "Mind Pixel built a live monitoring platform that gives energy operators full visibility into their smart grid infrastructure.",
       heading: "Smart grids need smarter interfaces we built both.",
       cta: "Discover Story",
     },
     ourWork: {
       heading: "Deep Heat,\nClean Future",
-      body: "Aurora's closed-loop system extracts heat from depths of 3–5 km. Mindpixel designed the control layer that operators rely on daily.",
+      body: "Aurora's closed-loop system extracts heat from depths of 3–5 km. Mind Pixel designed the control layer that operators rely on daily.",
       cta: "Explore Works",
     },
     details: {
       services: ["Dashboard Design", "Backend Engineering", "IoT Integration", "DevOps"],
       image: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1920&q=80",
       description:
-        "Mindpixel partnered with Aurora Energy to build a real-time analytics dashboard for smart grid monitoring. The platform ingests live telemetry from thousands of distributed sensors and surfaces actionable insights to grid operators across 14 countries all within a sub-200ms response window.",
+        "Mind Pixel partnered with Aurora Energy to build a real-time analytics dashboard for smart grid monitoring. The platform ingests live telemetry from thousands of distributed sensors and surfaces actionable insights to grid operators across 14 countries all within a sub-200ms response window.",
       specs: [
         { label: "Stack", value: "React / Node.js / Python / InfluxDB / Grafana" },
         { label: "Timescale", value: "20 Weeks" },
@@ -237,8 +237,8 @@ export default function IntegratedWorkPage() {
   return (
     <div className="bg-[#080808]">
       <SEO 
-        title="Project Details | MindPixel Portfolio" 
-        description="Explore our portfolio of high-performance websites and digital marketing campaigns. See how MindPixel turns browsers into believers." 
+        title="Project Details | Mind Pixel Portfolio" 
+        description="Explore our portfolio of high-performance websites and digital marketing campaigns. See how Mind Pixel turns browsers into believers." 
       />
 
       <style>{`

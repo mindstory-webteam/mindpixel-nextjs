@@ -215,7 +215,7 @@ export default function BlogDetailPage() {
   return (
     <div className="bg-[#fafbfc] min-h-screen">
       <SEO
-        title={blog.seoTitle || `${blog.title} | MyndPixel`}
+        title={blog.seoTitle || `${blog.title} | Mind Pixel`}
         description={blog.seoDescription || blog.excerpt}
         type="article"
         canonicalUrl={blog.canonicalUrl}

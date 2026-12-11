@@ -152,7 +152,7 @@ export default function EnquiryAbout() {
               maxWidth: "780px",
             }}
           >
-            MindPixel is the specialized web development & design arm of MindStory, based in Thrissur, Kerala. We engineer high-converting digital platforms, custom web applications, and growth infrastructure that turn visitors into loyal paying customers.
+            Mind Pixel is the specialized web development & design arm of MindStory, based in Thrissur, Kerala. We engineer high-converting digital platforms, custom web applications, and growth infrastructure that turn visitors into loyal paying customers.
           </p>
         </div>
 

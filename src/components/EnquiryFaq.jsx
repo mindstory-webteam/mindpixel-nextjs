@@ -3,7 +3,7 @@ import { useNavigate } from '@/lib/react-router-dom-compat';
 import SharedLeadForm from "./SharedLeadForm";
 
 const FAQS = [
-  { q: "What services does MindPixel offer?", a: "We offer end-to-end web design & development, brand identity, SEO, paid media, and growth marketing all under one roof as the creative arm of MindStory." },
+  { q: "What services does Mind Pixel offer?", a: "We offer end-to-end web design & development, brand identity, SEO, paid media, and growth marketing all under one roof as the creative arm of MindStory." },
   { q: "Where are you based?", a: "We're rooted in Thrissur, Kerala, but we serve brands across India and beyond. Great digital work knows no geography." },
   { q: "How long does a typical project take?", a: "A standard website takes 3–6 weeks from brief to launch. Brand identity projects vary from 2–4 weeks. We provide a detailed roadmap during our kickoff." },
   { q: "Do you work with startups?", a: "Absolutely. We love early-stage brands with a story to tell. Whether you're pre-launch or scaling fast, we tailor our process to your specific stage." },

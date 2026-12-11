@@ -8,7 +8,7 @@ const dataset = process.env.NEXT_PUBLIC_SANITY_DATASET || process.env.VITE_SANIT
 
 export default defineConfig({
   name: 'myndpixel',
-  title: 'MyndPixel Studio',
+  title: 'Mind Pixel Studio',
 
   projectId,
   dataset,

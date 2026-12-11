@@ -117,7 +117,7 @@ export default function EnquiryFooter() {
 
               <div>
                 <div className="flex items-center gap-3 mb-5">
-                  <Image src={img.myndpixel} alt="Mynd Pixel Logo" width={160} height={32} className="h-8 w-auto object-contain" />
+                  <Image src={img.myndpixel} alt="Mind Pixel Logo" width={160} height={32} className="h-8 w-auto object-contain" />
                 </div>
                 <p className="font-mono-dm text-[0.78rem] leading-relaxed max-w-62.5 mb-7" style={{ fontWeight: 400 }}>
                   We craft digital experiences at the intersection of bold ideas and pixel-perfect execution.
@@ -190,7 +190,7 @@ export default function EnquiryFooter() {
 
             {/* BOTTOM BAR */}
             <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pt-7 flex-wrap">
-              <p className="font-mono-dm text-[0.74rem]" style={{ fontWeight: 400 }}>© 2026 <span className="text-orange-800 font-semibold" style={{ fontWeight: 600 }}>MindPixel</span>. All rights reserved.</p>
+              <p className="font-mono-dm text-[0.74rem]" style={{ fontWeight: 400 }}>© 2026 <span className="text-orange-800 font-semibold" style={{ fontWeight: 600 }}>Mind Pixel</span>. All rights reserved.</p>
               {location.pathname !== '/enquiry' && (
                 <div className="flex gap-6">
                   <NavLink to="/privacy-policy" className="font-mono-dm text-[0.74rem] transition-colors duration-200 hover:text-orange-800" style={{ fontWeight: 400 }}>Privacy Policy</NavLink>
@@ -206,7 +206,7 @@ export default function EnquiryFooter() {
       <div className="xl:hidden">
         <div className="mobile-footer-scroll font-syne offscreen-section" style={{ background: "#e6e7e8", borderRadius: "0", padding: "32px 20px 20px" }}>
           <div className="flex items-center gap-3 mb-4">
-            <Image src={img.myndpixel} alt="Mynd Pixel Logo" width={160} height={40} className="h-10 w-auto object-contain" />
+            <Image src={img.myndpixel} alt="Mind Pixel Logo" width={160} height={40} className="h-10 w-auto object-contain" />
           </div>
           <p className="font-mono-dm text-[0.75rem] leading-relaxed text-black/60 mb-5" style={{ fontWeight: 400 }}>
             We craft digital experiences at the intersection of bold ideas and pixel-perfect execution.
@@ -279,7 +279,7 @@ export default function EnquiryFooter() {
 
           <div className="flex flex-col items-center gap-2 pt-2 pb-4">
             <p className="font-mono-dm text-[0.74rem] text-black/70 text-center" style={{ fontWeight: 400 }}>
-              © 2026 <span className="text-orange-800 font-semibold">MindPixel</span>. All rights reserved.
+              © 2026 <span className="text-orange-800 font-semibold">Mind Pixel</span>. All rights reserved.
             </p>
             {location.pathname !== '/enquiry' && (
               <div className="flex gap-5">

@@ -81,7 +81,7 @@ export default function ServiceDetailPage({ serviceSlug }) {
   return (
     <>
       <SEO
-        title={service.metaTitle || `${service.title} | MindPixel Services`}
+        title={service.metaTitle || `${service.title} | Mind Pixel Services`}
         description={service.metaDescription || service.shortDescription}
       />
 

@@ -149,7 +149,7 @@ const EnquiryNavbar = () => {
             {scrolled ? (
               <>
                 <div className="shrink-0">
-                  <Image src={img.myndpixel} alt="MyndPixel Logo" width={112} height={32} priority className="w-28 h-auto cursor-pointer" onClick={(e) => handleNavClick(e, '/enquiry#home')} />
+                  <Image src={img.myndpixel} alt="Mind Pixel Logo" width={112} height={32} priority className="w-28 h-auto cursor-pointer" onClick={(e) => handleNavClick(e, '/enquiry#home')} />
                 </div>
                 <div className="absolute left-1/2 -translate-x-1/2">
                   <ul className="flex flex-row gap-6">
@@ -172,7 +172,7 @@ const EnquiryNavbar = () => {
             ) : (
               <>
                 <div className="shrink-0">
-                  <Image src={img.myndpixel} alt="MyndPixel Logo" width={140} height={40} priority className="w-35 h-auto cursor-pointer" onClick={() => navigateTo('/')} />
+                  <Image src={img.myndpixel} alt="Mind Pixel Logo" width={140} height={40} priority className="w-35 h-auto cursor-pointer" onClick={() => navigateTo('/')} />
                 </div>
                 <div className="absolute left-1/2 -translate-x-1/2">
                   <ul className="flex flex-row gap-8">
@@ -211,7 +211,7 @@ const EnquiryNavbar = () => {
         >
           <Image
             src={img.myndpixel}
-            alt="MyndPixel Logo"
+            alt="Mind Pixel Logo"
             width={100}
             height={28}
             priority

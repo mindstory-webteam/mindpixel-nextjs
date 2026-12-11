@@ -5,52 +5,52 @@ const mockReviews = [
   {
     id: 1,
     name: "Rahul, Kochi",
-    description: "MindPixel delivered exactly what we needed for our business website. Their team was professional, responsive, and completed the project on time with excellent design quality.",
+    description: "Mind Pixel delivered exactly what we needed for our business website. Their team was professional, responsive, and completed the project on time with excellent design quality.",
   },
   {
     id: 2,
     name: "Priya S, Bengaluru",
-    description: "We approached MindPixel for web development and branding support. The entire process was smooth, and the final output exceeded our expectations.",
+    description: "We approached Mind Pixel for web development and branding support. The entire process was smooth, and the final output exceeded our expectations.",
   },
   {
     id: 3,
     name: "Arjun N, Chennai",
-    description: "Highly satisfied with the website and support provided by MindPixel. Their attention to detail and technical expertise really helped our business grow online.",
+    description: "Highly satisfied with the website and support provided by Mind Pixel. Their attention to detail and technical expertise really helped our business grow online.",
   },
   {
     id: 4,
     name: "Sneha K, Mumbai",
-    description: "MindPixel created a modern and user-friendly website for our company. The team understood our requirements clearly and delivered great results.",
+    description: "Mind Pixel created a modern and user-friendly website for our company. The team understood our requirements clearly and delivered great results.",
   },
   {
     id: 5,
     name: "Vishnu R, Hyderabad",
-    description: "Excellent service and timely delivery. MindPixel helped us build a strong online presence with a clean and professional website.",
+    description: "Excellent service and timely delivery. Mind Pixel helped us build a strong online presence with a clean and professional website.",
   },
   {
     id: 6,
     name: "Anjali Krishnan, Kochi",
-    description: "Working with MindPixel was a great experience. Their team handled our website project professionally and provided continuous support throughout the process.",
+    description: "Working with Mind Pixel was a great experience. Their team handled our website project professionally and provided continuous support throughout the process.",
   },
   {
     id: 7,
     name: "Rohit V, Delhi",
-    description: "MindPixel delivered a clean, fast, and modern website that perfectly matched our brand vision. Highly recommended for web and software solutions.",
+    description: "Mind Pixel delivered a clean, fast, and modern website that perfectly matched our brand vision. Highly recommended for web and software solutions.",
   },
   {
     id: 8,
     name: "Meera I, Chennai",
-    description: "The team at MindPixel understood our requirements quickly and transformed our ideas into a professional digital platform. Very happy with the outcome.",
+    description: "The team at Mind Pixel understood our requirements quickly and transformed our ideas into a professional digital platform. Very happy with the outcome.",
   },
   {
     id: 9,
     name: "Karthik R, Hyderabad",
-    description: "From design to development, MindPixel managed everything smoothly. Their communication and commitment to quality were impressive.",
+    description: "From design to development, Mind Pixel managed everything smoothly. Their communication and commitment to quality were impressive.",
   },
   {
     id: 10,
     name: "Neha J, Pune",
-    description: "We partnered with MindPixel for our company website and branding. The final result was professional, responsive, and delivered on schedule.",
+    description: "We partnered with Mind Pixel for our company website and branding. The final result was professional, responsive, and delivered on schedule.",
   }
 ];
 

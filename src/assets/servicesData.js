@@ -145,7 +145,7 @@ export const SERVICES_DATA = [
   {
     id: "02",
     slug: "saas-application",
-    metaTitle: "SaaS Products in Thrissur | MindPixel",
+    metaTitle: "SaaS Products in Thrissur | Mind Pixel",
     metaDescription:
       "Build scalable SaaS products in Thrissur with multi-tenant architecture, Stripe billing, secure RBAC, and real-time sync. Launch your SaaS idea.",
     title: "SaaS Application",
@@ -692,7 +692,7 @@ export const SERVICES_DATA = [
   {
     id: "06",
     slug: "seo",
-    metaTitle: "SEO Services in Thrissur | MindPixel",
+    metaTitle: "SEO Services in Thrissur | Mind Pixel",
     metaDescription:
       "Data-driven SEO services in Thrissur: technical audits, Core Web Vitals, keyword strategy, and schema markup. 100% white-hat SEO to grow organic leads.",
     title: "Search Engine Optimization (SEO)",

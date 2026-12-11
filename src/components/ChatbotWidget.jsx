@@ -12,7 +12,7 @@ export default function ChatbotWidget({
   apiEndpoint = '/api/chat',
   brandColor = '#1a1a1a',
   brandName = 'Elo',
-  companyName = 'Mindpixel',
+  companyName = 'Mind Pixel',
 }) {
   const [isOpen, setIsOpen] = useState(false);
   const [lottieReady, setLottieReady] = useState(false);

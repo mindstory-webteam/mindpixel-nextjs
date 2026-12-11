@@ -31,7 +31,7 @@ export default function ServicesPage() {
     <>
       <SEO
         title="Services | Web Design, SEO & Growth Marketing"
-        description="Discover MindPixel's services: Web Design & Development, UI/UX, SEO, and Growth Marketing. We build sites that sell and data-driven strategies."
+        description="Discover Mind Pixel's services: Web Design & Development, UI/UX, SEO, and Growth Marketing. We build sites that sell and data-driven strategies."
       />
 
       <div ref={containerRef} style={{ background: "#fff" }}>

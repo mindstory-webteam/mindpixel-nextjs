@@ -7,8 +7,8 @@ const TermsCondition = () => {
   return (
     <div style={{ background: '#ffffff', minHeight: '100vh', fontFamily: "'Syne', sans-serif" }}>
       <SEO 
-        title="Terms & Conditions | MindPixel Digital Company" 
-        description="Review the Terms and Conditions for MindPixel, a full-service web design and digital marketing company based in Thrissur, Kerala." 
+        title="Terms & Conditions | Mind Pixel Digital Company" 
+        description="Review the Terms and Conditions for Mind Pixel, a full-service web design and digital marketing company based in Thrissur, Kerala." 
       />
 
       {/* Breadcrumb section */}

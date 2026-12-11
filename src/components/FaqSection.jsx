@@ -13,8 +13,8 @@ const SERVICES = [
 
 const FAQS = [
   {
-    q: "What services does MindPixel offer?",
-    a: "MindPixel offers web design and development, custom software, mobile app development, SaaS applications, enterprise software, UI/UX design, SEO, paid media, and growth marketing under one roof as the creative and web arm of MindStory."
+    q: "What services does Mind Pixel offer?",
+    a: "Mind Pixel offers web design and development, custom software, mobile app development, SaaS applications, enterprise software, UI/UX design, SEO, paid media, and growth marketing under one roof as the creative and web arm of MindStory."
   },
   {
     q: "Where are you based?",

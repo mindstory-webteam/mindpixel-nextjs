@@ -141,7 +141,7 @@ export default function EnquiryHero() {
               maxWidth: "580px",
             }}
           >
-            MindPixel builds ultra-fast, custom websites, SaaS platforms, and conversion-focused web solutions engineered to turn your ad traffic into consistent revenue.
+            Mind Pixel builds ultra-fast, custom websites, SaaS platforms, and conversion-focused web solutions engineered to turn your ad traffic into consistent revenue.
           </p>
 
           {/* Stats Row with Animated Number Counters */}

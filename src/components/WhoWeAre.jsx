@@ -137,7 +137,7 @@ const WhoWeAre = () => {
             </div>
           </div>
           <p ref={paraRef} className="syne max-w-full lg:max-w-95 text-base leading-[1.7] text-black font-light lg:pt-2">
-            MindPixel is the software & web development wing of MindStory in Thrissur, Kerala. We build websites, software, and digital experiences with clean design, fast performance, and user-friendly features that help businesses grow and succeed online.
+            Mind Pixel is the software & web development wing of MindStory in Thrissur, Kerala. We build websites, software, and digital experiences with clean design, fast performance, and user-friendly features that help businesses grow and succeed online.
           </p>
         </div>
 
@@ -176,7 +176,7 @@ const WhoWeAre = () => {
                 <div>
                   <span className="syne inline-block text-[0.65rem] sm:text-[0.7rem] font-medium tracking-widest uppercase py-1 mb-4 text-white/70">Web Design & Develop</span>
                   <h2 className="syne text-[1.1rem] sm:text-[1.4rem] font-normal leading-[1.2] text-white mb-2">Sites that sell,<br />not just shine</h2>
-                  <p className="syne text-[0.78rem] sm:text-[0.88rem] leading-[1.6] font-light text-white/65 m-0">Conversion-focused UI by MindPixel.</p>
+                  <p className="syne text-[0.78rem] sm:text-[0.88rem] leading-[1.6] font-light text-white/65 m-0">Conversion-focused UI by Mind Pixel.</p>
                 </div>
                 <div className="flex justify-between items-end mt-4">
                   <div className="syne text-[0.65rem] sm:text-[0.72rem] text-white/80 font-normal">SEO · UX</div>
@@ -241,7 +241,7 @@ const WhoWeAre = () => {
               <div>
                 <span className="syne inline-block text-[0.7rem] font-medium tracking-widest uppercase py-1 mb-5 text-white/70">Web Design & Develop</span>
                 <h2 className="syne text-[1.6rem] font-normal leading-[1.2] text-white mb-3">Sites that sell,<br />not just shine</h2>
-                <p className="syne text-[1rem] leading-[1.6] font-light text-white/65 m-0">MindPixel crafts high-performance websites with obsessive attention to UX, speed, and conversion.</p>
+                <p className="syne text-[1rem] leading-[1.6] font-light text-white/65 m-0">Mind Pixel crafts high-performance websites with obsessive attention to UX, speed, and conversion.</p>
               </div>
               <div className="flex justify-between items-end">
                 <div className="syne text-[0.75rem] text-white/80 font-normal">SEO<br />UI/UX</div>
