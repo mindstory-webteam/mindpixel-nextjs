@@ -1,4 +1,4 @@
-import { useState, useRef, useEffect } from "react";
+import { useRef, useEffect } from "react";
 import Image from "next/image";
 import gsap from "gsap";
 import { Swiper, SwiperSlide } from "swiper/react";
@@ -133,45 +133,7 @@ const PATH_A = "M227.549 1818.76C227.549 1818.76 406.016 2207.75 569.049 2130.26
 const PATH_B = "M1661.28 2255.51C1661.28 2255.51 2311.09 1960.37 2111.78 1817.01C1944.47 1696.67 718.456 2870.17 499.781 2255.51C308.969 1719.17 2457.51 1613.83 2111.78 963.512C1766.05 313.198 427.949 2195.17 132.281 1455.51C-155.219 736.292 2014.78 891.514 1708.78 252.012C1437.81 -314.29 369.471 909.169 132.281 566.512C18.1772 401.672 244.781 193.012 244.781 193.012";
 
 function Counter({ endValue, suffix = "+" }) {
-  const [displayValue, setDisplayValue] = useState(0);
-  const ref = useRef(null);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-
-    let animId = null;
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          observer.disconnect();
-          const duration = 2000;
-          let startTime = null;
-          const step = (timestamp) => {
-            if (!startTime) startTime = timestamp;
-            const progress = Math.min((timestamp - startTime) / duration, 1);
-            const ease = 1 - Math.pow(1 - progress, 3);
-            setDisplayValue(Math.floor(ease * endValue));
-            if (progress < 1) {
-              animId = requestAnimationFrame(step);
-            } else {
-              setDisplayValue(endValue);
-            }
-          };
-          animId = requestAnimationFrame(step);
-        }
-      },
-      { rootMargin: "0px 0px -50px 0px" }
-    );
-
-    observer.observe(el);
-    return () => {
-      observer.disconnect();
-      if (animId) cancelAnimationFrame(animId);
-    };
-  }, [endValue]);
-
-  return <span ref={ref}>{displayValue}{suffix}</span>;
+  return <span>{endValue}{suffix}</span>;
 }
 
 function Tile({ cat }) {
@@ -372,7 +334,7 @@ export default function Portfolio() {
 
         <div style={{ backgroundColor: "#fafafa", borderRadius: "14px", padding: "30px 20px" }}>
           <div className="grid grid-cols-2 gap-6 text-center">
-            {[{ val: 120, label: "Projects" }, { val: 80, label: "Happy Clients" }, { val: 120, label: "Countries" }, { val: 80, label: "Years" }].map(({ val, label }) => (
+            {[{ val: 150, label: "Projects" }, { val: 100, label: "Happy Clients" }, { val: 5, label: "Countries" }, { val: 10, label: "Years" }].map(({ val, label }) => (
               <div key={label}>
                 <div style={{ fontSize: "2rem", color: "#1a1a1a", fontFamily: "'Syne', sans-serif" }}><Counter endValue={val} /></div>
                 <div style={{ fontSize: 11, textTransform: "uppercase", color: "rgba(0,0,0,0.6)", marginTop: 4, fontFamily: "'Syne', sans-serif" }}>{label}</div>

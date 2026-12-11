@@ -1,4 +1,4 @@
-import React, { useEffect, useState, useRef } from "react";
+import React, { useEffect, useState } from "react";
 import Image from "next/image";
 import { BarChart3, Code2, LayoutDashboard, Rocket, ShieldCheck, Globe } from "lucide-react";
 import { img } from "../assets/assest";
@@ -34,47 +34,9 @@ const metrics = [
 ];
 
 function Counter({ endValue, prefix = "", suffix = "+" }) {
-  const [displayValue, setDisplayValue] = useState(0);
-  const ref = useRef(null);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-
-    let animId = null;
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          observer.disconnect();
-          const duration = 2000;
-          let startTime = null;
-          const step = (timestamp) => {
-            if (!startTime) startTime = timestamp;
-            const progress = Math.min((timestamp - startTime) / duration, 1);
-            const ease = 1 - Math.pow(1 - progress, 3);
-            setDisplayValue(Math.floor(ease * endValue));
-            if (progress < 1) {
-              animId = requestAnimationFrame(step);
-            } else {
-              setDisplayValue(endValue);
-            }
-          };
-          animId = requestAnimationFrame(step);
-        }
-      },
-      { rootMargin: "0px 0px -50px 0px" }
-    );
-
-    observer.observe(el);
-    return () => {
-      observer.disconnect();
-      if (animId) cancelAnimationFrame(animId);
-    };
-  }, [endValue]);
-
   return (
-    <span ref={ref}>
-      {prefix}{displayValue}{suffix}
+    <span>
+      {prefix}{endValue}{suffix}
     </span>
   );
 }
